@@ -23,10 +23,18 @@ url = "index.xml"
 title = "間瀬bbのプロフィール"
 
   [[entries.entries]]
-  title = "2006年3月8日生まれ(18歳) B1 コンピュータオタク"
+  title = "2006年3月8日生まれ(20歳) B3"
 
   [[entries.entries]]
   title = "主な登壇など"
+    [[entries.entries.entries]]
+    title = "セキュリティーキャンプ 全国大会 2026 NOCチューター"
+    [[entries.entries.entries]]
+    title = "セキュリティーキャンプ ネクスト 2025 チューター"
+    [[entries.entries.entries]]
+    title = "セキュリティ・ミニキャンプ in 岩手 2024 チューター"
+    [[entries.entries.entries]]
+    title = "セキュリティーキャンプ 全国大会 2024 ネクスト受講生"
     [[entries.entries.entries]]
     title = "CODE BLUE2022/2023 学生スタッフ"
     [[entries.entries.entries]]
@@ -48,9 +56,10 @@ title = "間瀬bbのプロフィール"
     [[entries.entries.entries]]
     title = "Misskey.io : <a href='https://misskey.io/@masebb'>@masebb</a>"
     [[entries.entries.entries]]
-    title = "Discord : 間瀬BB#9699"
+    title = "Discord : masebb"
 
   [[entries.entries]]
   title = "証明書"
     [[entries.entries.entries]]
-    title = "SSH公開鍵 : <br> <code> ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIC2xzCqMGaMtrtpPM1URw3xuLThzRFKAEJaAE0KAxBqP masebb </code>"
+    title = "SSH公開鍵 : <br> <code> ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICMlxis59yJfmShz5AYvmtUUhCLGvXl1QKLXs9rRsPFY </code>"
+
